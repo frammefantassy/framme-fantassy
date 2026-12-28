@@ -40,7 +40,7 @@ const WeddingsPage: NextPage<GalleryProps> = (props) => {
   return (
     <>
       <Head>
-        <title>{toTitleCase(deslugify(slug as string))} | Frame Fantasy</title>
+        <title>{toTitleCase(deslugify(slug as string))} | Framme Fantassy</title>
       </Head>
 
       <Gallery {...props} />

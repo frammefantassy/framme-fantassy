@@ -17,7 +17,7 @@ const Navbar = () => {
     <nav className="fixed top-0 left-0 w-full bg-secondary z-40">
       <div className="w-full px-10 mx-auto hidden lg:flex items-center justify-between py-4">
         <Link href={ROUTES.INDEX}>
-          <img src="/brand/RTwT.png" alt="Frame Fantasy" className="w-40" />
+          <img src="/brand/RTwT.png" alt="Framme Fantassy" className="w-40" />
         </Link>
 
         <Link href={ROUTES.ABOUT} className="text-lg font-medium capitalize">

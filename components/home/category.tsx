@@ -25,7 +25,7 @@ const Category = ({ href, slug, tagline }: CategoryProps) => {
             >
               <img
                 src={`/featured/${slug}/${i}.jpg`}
-                alt={`Frame Fantasy | ${deslugify(slug)}`}
+                alt={`Framme Fantassy | ${deslugify(slug)}`}
                 className={`${
                   slug === SLUGS.COMMERCIAL_FASHION
                     ? "object-top"

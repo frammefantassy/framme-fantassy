@@ -51,7 +51,7 @@ export const sendEmail = async ({
   }
 
   const inbox = CONTACT_EMAIL || sender;
-  const from = { name: "Frame Fantasy", address: sender };
+  const from = { name: "Framme Fantassy", address: sender };
   const variables = { name, email, phone: phone ?? "", question };
   const [userHtml, webmasterHtml] = await Promise.all(
     [userTemplateUrl, webmasterTemplateUrl].map(async (url) => {
@@ -73,7 +73,7 @@ export const sendEmail = async ({
     from,
     to: inbox,
     replyTo: email,
-    subject: `[Frame Fantasy enquiry] ${email}`,
+    subject: `[Framme Fantassy enquiry] ${email}`,
     text: "Thank you for submitting your query!",
     html: webmasterHtml,
   });

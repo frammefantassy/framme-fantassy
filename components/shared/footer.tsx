@@ -16,7 +16,7 @@ const Footer = () => {
         ))}
       </div>
 
-      <span>Copyright © 2020 Frame Fantasy - All Rights Reserved.</span>
+      <span>Copyright © 2020 Framme Fantassy - All Rights Reserved.</span>
     </footer>
   );
 };

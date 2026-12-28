@@ -11,7 +11,7 @@ const NotFound = () => {
   return (
     <>
       <Head>
-        <title>Not Found | Frame Fantasy</title>
+        <title>Not Found | Framme Fantassy</title>
       </Head>
 
       <section className="min-h-screen flex flex-col justify-center items-center">

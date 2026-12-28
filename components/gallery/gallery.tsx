@@ -9,7 +9,7 @@ const Gallery = ({ name, tagline, images }: GalleryProps) => {
 
       <Images
         images={images}
-        alt={`Frame Fantasy by Purbafalguni Paul | ${toTitleCase(
+        alt={`Framme Fantassy by Purbafalgunni Paul | ${toTitleCase(
           deslugify(name)
         )} - ${tagline}`}
       />

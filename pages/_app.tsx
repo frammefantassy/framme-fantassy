@@ -9,7 +9,7 @@ function MyApp({ Component, pageProps }: AppProps) {
   return (
     <>
       <Head>
-        <title>Frame Fantasy by Purbafalguni Paul</title>
+        <title>Framme Fantassy by Purbafalgunni Paul</title>
 
         <link
           rel="apple-touch-icon"

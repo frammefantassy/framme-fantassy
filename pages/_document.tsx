@@ -32,14 +32,14 @@ class MyDocument extends Document {
           <meta httpEquiv="content-language" content="en" />
           <meta name="language" content="English" />
 
-          <meta name="author" content="Purbafalguni Paul | Frame Fantasy" />
+          <meta name="author" content="Purbafalgunni Paul | Framme Fantassy" />
           <meta
             name="description"
             content="I have had the privilege to shoot many events and people. I am experienced with many locations and photography styles. The photograph style may differ from assignment to assignment, but my commitment to quality and craft is unwavering."
           />
           <meta name="image" content="/site/og-image.png" />
 
-          <meta itemProp="name" content="Purbafalguni Paul | Frame Fantasy" />
+          <meta itemProp="name" content="Purbafalgunni Paul | Framme Fantassy" />
           <meta
             itemProp="description"
             content="I have had the privilege to shoot many events and people. I am experienced with many locations and photography styles. The photograph style may differ from assignment to assignment, but my commitment to quality and craft is unwavering."
@@ -49,7 +49,7 @@ class MyDocument extends Document {
           <meta name="twitter:card" content="summary" />
           <meta
             name="twitter:title"
-            content="Purbafalguni Paul | Frame Fantasy"
+            content="Purbafalgunni Paul | Framme Fantassy"
           />
           <meta
             name="twitter:description"
@@ -59,7 +59,7 @@ class MyDocument extends Document {
           <meta name="twitter:creator" content="@FantasyFrame" />
           <meta name="twitter:image:src" content="/site/og-image.png" />
 
-          <meta name="og:title" content="Purbafalguni Paul | Frame Fantasy" />
+          <meta name="og:title" content="Purbafalgunni Paul | Framme Fantassy" />
           <meta
             name="og:description"
             content="I have had the privilege to shoot many events and people. I am experienced with many locations and photography styles. The photograph style may differ from assignment to assignment, but my commitment to quality and craft is unwavering."
@@ -67,7 +67,7 @@ class MyDocument extends Document {
           <meta name="og:image" content="/site/og-image.png" />
           <meta
             name="og:site_name"
-            content="Purbafalguni Paul | Frame Fantasy"
+            content="Purbafalgunni Paul | Framme Fantassy"
           />
           <meta name="og:type" content="website" />
         </Head>
