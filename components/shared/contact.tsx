@@ -97,7 +97,7 @@ const Contact = () => {
             onSubmit={async (values, { resetForm }) => {
               try {
                 setLoading(true);
-                await axios.post("/api/v1/contact", values);
+                await axios.post("https://formsubmit.co/ajax/purbafalgunnipaul@gmail.com", values);
                 toast.success(
                   "Thank you for your query! We'll get back to you soon!"
                 );
