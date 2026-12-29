@@ -18,23 +18,13 @@ const About = () => {
           <div className="mb-4">
             <h4 className="mb-2">My Story</h4>
             <p>
-              In 2012, I moved to Mumbai to get my Master's Degree in Journalism
-              & Mass Communication along with Diploma in Photography. After
-              three years of working as an assistant at a major photography
-              studio and working under many well-known photographers, I started
-              Framme Fantassy in Nov 2017. Meanwhile, I have achieved many awards
-              in photography, worked with many NGOs, Work with ICICI Bank.
-            </p>
+In 2012, I moved to Mumbai to pursue my Master's in Journalism and Mass Communication, alongside a Diploma in Photography. After three years assisting at a major photography studio and learning under several well-known photographers, I founded Framme Fantassy in November 2017. Along the way, my work has received several awards, and I have had the opportunity to work with NGOs as well as ICICI Bank.            </p>
           </div>
 
           <div>
             <h4 className="mb-2">My Experience</h4>
             <p>
-              I have had the privilege to shoot many events and people. I am
-              experienced with many locations and photography styles. The
-              photograph style may differ from assignment to assignment, but my
-              commitment to quality and craft is unwavering.
-            </p>
+Over the years, I have had the privilege of photographing a wide range of people and events, across many locations and styles. Every assignment asks for something different, and my approach changes with it. What never changes is my commitment to quality and to the craft itself.            </p>
           </div>
         </div>
       </div>
