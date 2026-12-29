@@ -1,4 +1,3 @@
-export const CONTACT_FORM_ENABLED =
-  process.env.NEXT_PUBLIC_CONTACT_FORM_ENABLED === "true";
+export const CONTACT_FORM_ENABLED = true;
 
-export const CONTACT_EMAIL = process.env.NEXT_PUBLIC_CONTACT_EMAIL?.trim();
+export const CONTACT_EMAIL = "purbafalgunnipaul@gmail.com";
