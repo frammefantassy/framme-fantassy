@@ -17,7 +17,7 @@ const Navbar = () => {
     <nav className="fixed top-0 left-0 w-full bg-secondary z-40">
       <div className="w-full px-10 mx-auto hidden lg:flex items-center justify-between py-4">
         <Link href={ROUTES.INDEX}>
-          <img src="/brand/RTwT.png" alt="Framme Fantassy" className="w-40" />
+          <img src="/brand/framme-fantassy-logo-white-text-transparent.svg" alt="Framme Fantassy" className="w-56" />
         </Link>
 
         <Link href={ROUTES.ABOUT} className="text-lg font-medium capitalize">
@@ -82,7 +82,10 @@ const Navbar = () => {
           </div>
         </div>
 
-        <div className="relative top-0 left-0 text-right mt-2 mr-4 rounded-full">
+        <div className="relative top-0 left-0 flex items-center justify-between mt-2 ml-4 mr-4 rounded-full">
+          <Link href={ROUTES.INDEX}>
+            <img src="/brand/framme-fantassy-logo-white-text-transparent.svg" alt="Framme Fantassy" className="w-48" />
+          </Link>
           <button
             onClick={() => setTopbarOpen(!topbarOpen)}
             className={`hamburger${topbarOpen ? " open" : ""}`}
